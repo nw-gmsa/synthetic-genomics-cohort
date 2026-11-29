@@ -1,0 +1,25 @@
+# Downloads (e.g. the Synthea Coherent Data Set, PDS test data packs) - large, regenerate
+data/
+
+# Generated output - regenerate; only samples/ is committed
+output/
+results/
+
+# Local configuration and credentials (FHIR server URLs, tokens)
+.env
+
+# FHIR validator and IG packages - downloaded on demand
+validator_cli.jar
+*.tgz
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editors and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
